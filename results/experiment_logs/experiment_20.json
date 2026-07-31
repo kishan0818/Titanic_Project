@@ -1,0 +1,43 @@
+{
+    "Timestamp": "2026-07-31T13:50:48.004288",
+    "Dataset Version": "encoded.csv",
+    "Model Name": "logistic_regression",
+    "Hyperparameters": {
+        "C": 10.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 1000,
+        "multi_class": "deprecated",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "Cross Validation Scores": {
+        "ROC-AUC Mean": 0.8548847276315928,
+        "ROC-AUC Std": 0.0210150668011317
+    },
+    "Test Metrics": {
+        "Accuracy": 0.8044692737430168,
+        "Precision": 0.7931034482758621,
+        "Recall": 0.6666666666666666,
+        "F1-Score": 0.7244094488188977,
+        "ROC-AUC": 0.8432147562582345,
+        "Specificity": 0.8909090909090909,
+        "Balanced Accuracy": 0.7787878787878788,
+        "MCC": 0.5798532412842439,
+        "Kappa": 0.5746486523185552,
+        "Log Loss": 0.4635442945002062
+    },
+    "Training Time": 4.243542194366455,
+    "Prediction Time": 1.9375838380952122e-05,
+    "Model Size": 2240,
+    "Random Seed": 42,
+    "Notes": "GridSearch optimized classification pipeline."
+}

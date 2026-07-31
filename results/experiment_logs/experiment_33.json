@@ -1,0 +1,41 @@
+{
+    "Timestamp": "2026-07-31T14:02:52.315910",
+    "Dataset Version": "encoded.csv",
+    "Model Name": "decision_tree",
+    "Hyperparameters": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 5,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 5,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+    },
+    "Cross Validation Scores": {
+        "ROC-AUC Mean": 0.8489734070063223,
+        "ROC-AUC Std": 0.0218482552986963
+    },
+    "Test Metrics": {
+        "Accuracy": 0.7821229050279329,
+        "Precision": 0.7678571428571429,
+        "Recall": 0.6231884057971014,
+        "F1-Score": 0.688,
+        "ROC-AUC": 0.7917654808959158,
+        "Specificity": 0.8818181818181818,
+        "Balanced Accuracy": 0.7525032938076417,
+        "MCC": 0.5301165489838894,
+        "Kappa": 0.523383628046699,
+        "Log Loss": 1.0629626792318159
+    },
+    "Training Time": 0.4590303897857666,
+    "Prediction Time": 2.6192745016939812e-05,
+    "Model Size": 6015,
+    "Random Seed": 42,
+    "Notes": "GridSearch optimized classification pipeline."
+}

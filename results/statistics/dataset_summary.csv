@@ -1,0 +1,2 @@
+raw_rows,columns,duplicates,train_samples,test_samples,survived_count,deceased_count
+891,12,0,712,179,342,549

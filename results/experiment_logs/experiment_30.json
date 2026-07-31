@@ -1,0 +1,36 @@
+{
+    "Timestamp": "2026-07-31T13:57:04.874598",
+    "Dataset Version": "encoded.csv",
+    "Model Name": "knn",
+    "Hyperparameters": {
+        "algorithm": "auto",
+        "leaf_size": 30,
+        "metric": "manhattan",
+        "metric_params": null,
+        "n_jobs": null,
+        "n_neighbors": 9,
+        "p": 2,
+        "weights": "uniform"
+    },
+    "Cross Validation Scores": {
+        "ROC-AUC Mean": 0.8574339397105856,
+        "ROC-AUC Std": 0.0255204765285882
+    },
+    "Test Metrics": {
+        "Accuracy": 0.776536312849162,
+        "Precision": 0.7377049180327869,
+        "Recall": 0.6521739130434783,
+        "F1-Score": 0.6923076923076923,
+        "ROC-AUC": 0.8341238471673255,
+        "Specificity": 0.8545454545454545,
+        "Balanced Accuracy": 0.7533596837944664,
+        "MCC": 0.5203343187255141,
+        "Kappa": 0.5179100457850795,
+        "Log Loss": 1.0313202242367654
+    },
+    "Training Time": 0.3190858364105224,
+    "Prediction Time": 6.224056861920063e-05,
+    "Model Size": 70695,
+    "Random Seed": 42,
+    "Notes": "GridSearch optimized classification pipeline."
+}

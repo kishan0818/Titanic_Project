@@ -1,0 +1,48 @@
+{
+    "Timestamp": "2026-07-31T14:03:05.217487",
+    "Dataset Version": "encoded.csv",
+    "Model Name": "gradient_boosting",
+    "Hyperparameters": {
+        "ccp_alpha": 0.0,
+        "criterion": "friedman_mse",
+        "init": null,
+        "learning_rate": 0.1,
+        "loss": "log_loss",
+        "max_depth": 3,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 200,
+        "n_iter_no_change": null,
+        "random_state": 42,
+        "subsample": 1.0,
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "Cross Validation Scores": {
+        "ROC-AUC Mean": 0.8885153916384324,
+        "ROC-AUC Std": 0.0212545733072786
+    },
+    "Test Metrics": {
+        "Accuracy": 0.8156424581005587,
+        "Precision": 0.8214285714285714,
+        "Recall": 0.6666666666666666,
+        "F1-Score": 0.736,
+        "ROC-AUC": 0.8013833992094861,
+        "Specificity": 0.9090909090909091,
+        "Balanced Accuracy": 0.7878787878787878,
+        "MCC": 0.6043854210956422,
+        "Kappa": 0.5967092237318222,
+        "Log Loss": 0.549075244047757
+    },
+    "Training Time": 5.248975515365601,
+    "Prediction Time": 3.0171271808986556e-05,
+    "Model Size": 262476,
+    "Random Seed": 42,
+    "Notes": "GridSearch optimized classification pipeline."
+}

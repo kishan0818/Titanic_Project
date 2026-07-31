@@ -1,0 +1,52 @@
+[2026-07-31 13:32:24] INFO - Random seeds set to 42
+[2026-07-31 13:32:24] INFO - Output directories verified.
+[2026-07-31 13:32:24] INFO - Encoded dataset loaded. Shape: (891, 14)
+[2026-07-31 13:32:24] INFO - Features: ['Pclass', 'Sex', 'Age', 'SibSp', 'Parch', 'Fare', 'Embarked_C', 'Embarked_Q', 'Embarked_S']
+[2026-07-31 13:32:24] INFO - Train features: (712, 9), Test features: (179, 9)
+[2026-07-31 13:32:24] INFO - Starting hyperparameter tuning with 5-Fold Stratified Cross Validation...
+[2026-07-31 13:32:24] INFO - Tuning logistic_regression...
+[2026-07-31 13:32:29] INFO - Tuning logistic_regression complete. Best Params: {'model__C': 10.0, 'model__penalty': 'l2', 'model__solver': 'lbfgs'}
+[2026-07-31 13:32:29] INFO - CV ROC-AUC: 0.8549 ± 0.0210 | Accuracy: 0.7949 ± 0.0273
+[2026-07-31 13:32:29] INFO - Tuning decision_tree...
+[2026-07-31 13:32:29] INFO - Tuning decision_tree complete. Best Params: {'model__criterion': 'gini', 'model__max_depth': 5, 'model__min_samples_split': 5}
+[2026-07-31 13:32:29] INFO - CV ROC-AUC: 0.8490 ± 0.0218 | Accuracy: 0.8090 ± 0.0094
+[2026-07-31 13:32:29] INFO - Tuning random_forest...
+[2026-07-31 13:32:34] INFO - Tuning random_forest complete. Best Params: {'model__max_depth': 7, 'model__min_samples_split': 2, 'model__n_estimators': 50}
+[2026-07-31 13:32:34] INFO - CV ROC-AUC: 0.8799 ± 0.0150 | Accuracy: 0.8090 ± 0.0224
+[2026-07-31 13:32:34] INFO - Tuning gradient_boosting...
+[2026-07-31 13:32:40] INFO - Tuning gradient_boosting complete. Best Params: {'model__learning_rate': 0.1, 'model__max_depth': 3, 'model__n_estimators': 200}
+[2026-07-31 13:32:40] INFO - CV ROC-AUC: 0.8885 ± 0.0213 | Accuracy: 0.8259 ± 0.0203
+[2026-07-31 13:32:40] INFO - Tuning knn...
+[2026-07-31 13:32:40] INFO - Tuning knn complete. Best Params: {'model__metric': 'manhattan', 'model__n_neighbors': 9, 'model__weights': 'uniform'}
+[2026-07-31 13:32:40] INFO - CV ROC-AUC: 0.8574 ± 0.0255 | Accuracy: 0.7992 ± 0.0160
+[2026-07-31 13:32:40] INFO - Tuning svm...
+[2026-07-31 13:32:54] INFO - Tuning svm complete. Best Params: {'model__C': 0.1, 'model__gamma': 'auto', 'model__kernel': 'rbf'}
+[2026-07-31 13:32:54] INFO - CV ROC-AUC: 0.8557 ± 0.0196 | Accuracy: 0.7907 ± 0.0125
+[2026-07-31 13:32:54] INFO - Cross validation results exported to results/metrics/.
+[2026-07-31 13:32:54] INFO - Phase 2 training script finished successfully.
+[2026-07-31 14:01:44] INFO - Random seeds set to 42
+[2026-07-31 14:01:44] INFO - Output directories verified.
+[2026-07-31 14:01:45] INFO - Encoded dataset loaded. Shape: (891, 14)
+[2026-07-31 14:01:45] INFO - Features: ['Pclass', 'Sex', 'Age', 'SibSp', 'Parch', 'Fare', 'Embarked_C', 'Embarked_Q', 'Embarked_S']
+[2026-07-31 14:01:45] INFO - Train features: (712, 9), Test features: (179, 9)
+[2026-07-31 14:01:45] INFO - Starting hyperparameter tuning with 5-Fold Stratified Cross Validation...
+[2026-07-31 14:01:45] INFO - Tuning logistic_regression...
+[2026-07-31 14:01:49] INFO - Tuning logistic_regression complete. Best Params: {'model__C': 10.0, 'model__penalty': 'l2', 'model__solver': 'lbfgs'}
+[2026-07-31 14:01:49] INFO - CV ROC-AUC: 0.8549 ± 0.0210 | Accuracy: 0.7949 ± 0.0273
+[2026-07-31 14:01:49] INFO - Tuning decision_tree...
+[2026-07-31 14:01:49] INFO - Tuning decision_tree complete. Best Params: {'model__criterion': 'gini', 'model__max_depth': 5, 'model__min_samples_split': 5}
+[2026-07-31 14:01:49] INFO - CV ROC-AUC: 0.8490 ± 0.0218 | Accuracy: 0.8090 ± 0.0094
+[2026-07-31 14:01:49] INFO - Tuning random_forest...
+[2026-07-31 14:01:54] INFO - Tuning random_forest complete. Best Params: {'model__max_depth': 7, 'model__min_samples_split': 2, 'model__n_estimators': 50}
+[2026-07-31 14:01:54] INFO - CV ROC-AUC: 0.8799 ± 0.0150 | Accuracy: 0.8090 ± 0.0224
+[2026-07-31 14:01:54] INFO - Tuning gradient_boosting...
+[2026-07-31 14:01:59] INFO - Tuning gradient_boosting complete. Best Params: {'model__learning_rate': 0.1, 'model__max_depth': 3, 'model__n_estimators': 200}
+[2026-07-31 14:01:59] INFO - CV ROC-AUC: 0.8885 ± 0.0213 | Accuracy: 0.8259 ± 0.0203
+[2026-07-31 14:01:59] INFO - Tuning knn...
+[2026-07-31 14:02:00] INFO - Tuning knn complete. Best Params: {'model__metric': 'manhattan', 'model__n_neighbors': 9, 'model__weights': 'uniform'}
+[2026-07-31 14:02:00] INFO - CV ROC-AUC: 0.8574 ± 0.0255 | Accuracy: 0.7992 ± 0.0160
+[2026-07-31 14:02:00] INFO - Tuning svm...
+[2026-07-31 14:02:13] INFO - Tuning svm complete. Best Params: {'model__C': 0.1, 'model__gamma': 'auto', 'model__kernel': 'rbf'}
+[2026-07-31 14:02:13] INFO - CV ROC-AUC: 0.8557 ± 0.0196 | Accuracy: 0.7907 ± 0.0125
+[2026-07-31 14:02:13] INFO - Cross validation results exported to results/metrics/.
+[2026-07-31 14:02:13] INFO - Phase 2 training script finished successfully.

@@ -1,0 +1,47 @@
+{
+    "Timestamp": "2026-07-31T13:56:50.043810",
+    "Dataset Version": "encoded.csv",
+    "Model Name": "random_forest",
+    "Hyperparameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 7,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 50,
+        "n_jobs": null,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "Cross Validation Scores": {
+        "ROC-AUC Mean": 0.8799302586998511,
+        "ROC-AUC Std": 0.0150033710828692
+    },
+    "Test Metrics": {
+        "Accuracy": 0.8100558659217877,
+        "Precision": 0.8070175438596491,
+        "Recall": 0.6666666666666666,
+        "F1-Score": 0.7301587301587301,
+        "ROC-AUC": 0.852042160737813,
+        "Specificity": 0.9,
+        "Balanced Accuracy": 0.7833333333333333,
+        "MCC": 0.5920129563004274,
+        "Kappa": 0.5856481481481481,
+        "Log Loss": 0.4432762776372766
+    },
+    "Training Time": 4.764623641967773,
+    "Prediction Time": 3.58293842336985e-05,
+    "Model Size": 426053,
+    "Random Seed": 42,
+    "Notes": "GridSearch optimized classification pipeline."
+}

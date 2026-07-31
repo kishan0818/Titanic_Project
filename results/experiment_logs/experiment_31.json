@@ -1,0 +1,43 @@
+{
+    "Timestamp": "2026-07-31T13:57:11.462263",
+    "Dataset Version": "encoded.csv",
+    "Model Name": "svm",
+    "Hyperparameters": {
+        "C": 0.1,
+        "break_ties": false,
+        "cache_size": 200,
+        "class_weight": null,
+        "coef0": 0.0,
+        "decision_function_shape": "ovr",
+        "degree": 3,
+        "gamma": "auto",
+        "kernel": "rbf",
+        "max_iter": -1,
+        "probability": true,
+        "random_state": 42,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+    },
+    "Cross Validation Scores": {
+        "ROC-AUC Mean": 0.855707532482611,
+        "ROC-AUC Std": 0.0195694753319361
+    },
+    "Test Metrics": {
+        "Accuracy": 0.776536312849162,
+        "Precision": 0.8085106382978723,
+        "Recall": 0.5507246376811594,
+        "F1-Score": 0.6551724137931034,
+        "ROC-AUC": 0.8520421607378129,
+        "Specificity": 0.9181818181818182,
+        "Balanced Accuracy": 0.7344532279314888,
+        "MCC": 0.5186462062299076,
+        "Kappa": 0.49852920577111637,
+        "Log Loss": 0.4498220984733558
+    },
+    "Training Time": 13.130055665969849,
+    "Prediction Time": 5.6976712615796306e-05,
+    "Model Size": 48090,
+    "Random Seed": 42,
+    "Notes": "GridSearch optimized classification pipeline."
+}
