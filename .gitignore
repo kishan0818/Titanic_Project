@@ -17,6 +17,6 @@ Thumbs.db
 # Jupyter Notebook Checkpoints
 .ipynb_checkpoints/
 
-# Model Checkpoints and Results (keep folders but ignore binary artifacts)
-titanic-project/models/*.pkl
-*.pkl
+# # Model Checkpoints and Results (keep folders but ignore binary artifacts)
+# titanic-project/models/*.pkl
+# *.pkl
