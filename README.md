@@ -2,6 +2,11 @@
 
 An end-to-end, production-ready Machine Learning system built with Python, Scikit-learn, Streamlit, FastAPI, and Docker. This project is structured as a submission-ready college mini project and GitHub portfolio showcase.
 
+> [!NOTE]
+> **🌐 Live Deployment on AWS EC2**:
+> * **Interactive Streamlit Dashboard**: [http://3.82.51.152:8501](http://3.82.51.152:8501)
+> * **FastAPI Production Web Service**: [http://3.82.51.152:8000](http://3.82.51.152:8000)
+
 ---
 
 ## 🚢 Project Overview
